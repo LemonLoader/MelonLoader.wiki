@@ -1,0 +1,6 @@
+- Q: Does this work on emulators such as Bluestacks?
+  - Bluestacks is incredibly unstable when using mod loaders. It may or may not work depending on your environment (or what day it is.)
+- Q: Does this work with game X or Y?
+  - [Try it and see](https://tryitands.ee/)
+- Q: Why game/mod no work??
+  - ¯\\\_(ツ)\_/¯

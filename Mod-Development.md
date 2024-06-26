@@ -8,7 +8,4 @@ A few extra things, to check if the user is running Lemon you can use either
   - `MelonUtils.CurrentPlatform == (MelonPlatformAttribute.CompatiblePlatforms)3` if you're using base MelonLoader assemblies
   - `MelonUtils.CurrentPlatform == MelonPlatformAttribute.CompatiblePlatforms.ANDROID` if you're using LemonLoader assemblies
 
-TODO
-Test this, I don't actually know if it works properly on Android.
-
-Lemon 0.2.0 has implemented the NativeLibrary helper class from MelonLoader, meaning you can load custom native libraries that were not packed into the game's APK. See the [NativeLibrary class](https://github.com/LemonLoader/MelonLoader/blob/lemon/MelonLoader/Utils/NativeLibrary.cs) for more information.
+Lemon 0.2.0 has implemented the NativeLibrary helper class from MelonLoader, meaning you can load custom native libraries that were not packed into the game's APK. See the [NativeLibrary class](https://github.com/LemonLoader/MelonLoader2/blob/lemon/MelonLoader/Utils/NativeLibrary.cs) for more information.

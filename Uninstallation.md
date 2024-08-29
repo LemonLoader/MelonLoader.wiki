@@ -1,3 +1,9 @@
-TODO
+With Lemon 0.2.0+, the installer now has a system to backup and restore unpatched APKs.
 
-This project is not yet finished, so the uninstallation process (if any will exist) is not yet finalized.
+In order to take advantage of this feature, you will need to patch a previously unpatched version of the game (basically, patch a clean install to set it up).
+
+To restore back to the clean copy of the game, click on it in the installer, then press "Restore unpatched APK(s)" located at the bottom of the screen.
+
+-----------
+
+If you did not use this feature, the only way is to reinstall the game.

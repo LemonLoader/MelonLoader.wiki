@@ -1,6 +1,6 @@
 Welcome to the LemonLoader wiki!
 
-- Current base MelonLoader version: `0.6.3`
+- Current base MelonLoader version: `0.6.5`
 - Supported Unity scripting runtimes: `IL2CPP`
 - Supported Android architectures: `arm64-v8a`
 

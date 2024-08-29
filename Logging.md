@@ -4,8 +4,6 @@
 - Verbose:
   - `adb logcat -v time MelonLoader:D CRASH:D Mono:D mono:D mono-rt:D Zygote:D A64_HOOK:V DEBUG:D Unity:D Binder:D AndroidRuntime:D *:S`
 
-TO(re)DO
-This may be moved.
 ## File Logging
-- Log files are located in `/sdcard/Android/data/<package name>/files/melonloader/etc/Logs`
-- `Latest.log` (from the latest start of the game) is located at `/sdcard/Android/data/<package name>/files/melonloader/etc/Latest.log`
+- Log files are located in `/sdcard/MelonLoader/<package name>/MelonLoader/Logs`
+- `Latest.log` (from the latest start of the game) is located at `/sdcard/MelonLoader/<package name>/MelonLoader/Latest.log`

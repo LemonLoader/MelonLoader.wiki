@@ -6,7 +6,7 @@
 - Plugin DLLs can be placed in `/sdcard/MelonLoader/<package name>/Plugins`
 
 MelonPreferences are stored in `/sdcard/MelonLoader/<package name>/UserData/MelonPreferences.cfg`
-  - Modified by pulling to a PC, modifying, then pushing (or an on-device file manager, if it can access app data)
+  - Modified by pulling to a PC, modifying, then pushing (or an on-device file manager)
 
 If a mod is developed for a PC version of a game, that build of the mod can still be used on Lemon if the scripting runtimes match
   - Example: BONELAB is built for IL2CPP on both PC and Quest, in most cases, mods built with the PC assemblies of BONELAB work fine with Lemon

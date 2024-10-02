@@ -19,12 +19,13 @@ LemonLoader developers are not responsible for broken apps, lost save data, acco
 9. Start the app, depending on the size of the app, the first boot can take from 1 to 20+ minutes. Be patient, and hope it doesn't crash.
 
 ## From Windows
-0. Download the installer zip from the [releases](https://github.com/LemonLoader/MelonLoader/releases/latest) and run `MelonLoader.Installer.exe`.
+0. Download the installer zip from the [releases](https://github.com/LemonLoader/MelonLoader/releases/latest) and run `MelonLoader.Installer.App.exe`.
 1. Plug your device into your computer and make sure it's set up for USB debugging, including accepting any RSA key fingerprints.
 2. In the installer, find your device and press "Use this Device."
 3. Choose your app from the list and select Patch.
 4. Wait for the patch to finish, make sure your device doesn't turn off.
-   - The Windows installer is able to automatically back-up and restore any app data.
+   - The Windows installer is able to automatically back-up any app data.
+   - **It is currently unable to restore app data. While OBBs work fine, app data will only be backed up.**
 5. If the app was successfully patched, the patch button should just say "Patched."
    - Oculus' UI may get confused at this point and say the app is not installed. To fix this, just restart your headset
 6. Start the app, depending on the size of the app, the first boot can take from 1 to 20+ minutes. Be patient, and hope it doesn't crash.
